@@ -1,167 +1,186 @@
 {
- "email": "s.akhtar7958@gmail.com",
- "showreel": "",
- "text": {
-  "t1": "Creative digital marketer. Ideas that look good and <em>sell.</em>",
-  "t2": "A creative digital marketer who conceives, directs, designs and measures: cinematic films, product ads, Motion Graphics, Graphic Design and Digital Campaigns, with no account managers and no handoffs.",
-  "t3": "Concept &amp; direction",
-  "t4": "Film &amp; edit",
-  "t5": "Design",
-  "t6": "Campaign &amp; measure",
-  "t7": "Films, ads, design <em>and campaigns.</em>",
-  "t8": "From idea to <em>measurable impact.</em>",
-  "t9": "Concept",
-  "t10": "Brief, audience and a single idea strong enough to carry a film, an ad or a whole campaign.",
-  "t11": "Direction",
-  "t12": "Look, tone and storyboard decided up front, so every asset feels like one world.",
-  "t13": "Craft",
-  "t14": "Shooting, editing, grading and design, hands-on, in video and static formats.",
-  "t15": "Distribute &amp; measure",
-  "t16": "Launch on Google and Meta with tracking in place, then read the numbers and iterate.",
-  "t17": "One point of contact",
-  "t18": "You brief me and I answer. No account layers.",
-  "t19": "Creative and performance together",
-  "t20": "The person who makes the ad also reads the dashboard.",
-  "t21": "Straight feedback",
-  "t22": "If a concept won’t work, I’ll say so before we make it.",
-  "t23": "Creativity, <em>backed by numbers.</em>",
-  "t24": "I’m Shoaib, a creative digital marketer from Howrah, Kolkata. MBA in Marketing (EIILM, 2025), Google Digital Marketing &amp; E-commerce certified, with hands-on B2B lead generation for heavy-equipment brands. I make the idea, make the asset, and read the results.",
-  "t25": "Got something to <em>make or sell?</em>",
-  "t26": "Brief me",
-  "t27": "Tell me what you’re launching and who it’s for. I’ll reply with an honest view and a first idea.",
-  "t28": "Say hello",
-  "t29": "Prefer to talk first? Find me here."
- },
- "projects": [
-  {
-   "id": "darjeeling",
-   "title": "Travel Flim",
-   "category": "films",
-   "type": "video",
-   "note": "Cinematic film",
-   "cover": "",
-   "src": "",
-   "brief": "",
-   "idea": "",
-   "execution": "",
-   "result": ""
+  "email": "s.akhtar7958@gmail.com",
+  "showreel": "",
+  "text": {
+    "intro": "I’m Shoaib Akhtar, a Kolkata-based marketer connecting brand storytelling, search and paid media to the enquiries that reach sales teams.",
+    "bio": "I started on the shop floor at Zudio in Howrah. Watching shoppers weigh price, fit and convenience taught me to pay attention to the questions people ask just before they buy. At DOZCO, the product might be a dozer, but that habit still shapes how I work.",
+    "ambition": "I’m building a creative practice around gaming, technology, pop culture and everyday life in India. I want to direct short films and product campaigns with dry humour, deliberate framing and sound built from voices, objects and places. My long-term goal is to lead creative strategy for brands in India and beyond.",
+    "scope": "₹1 lakh",
+    "profiles": "40+",
+    "branches": "40",
+    "sales": "₹1,58,386",
+    "personal": "I’m Shoaib, a marketer from Howrah. After work, I’m usually somewhere between a fighting game and a DaVinci Resolve timeline. Sometimes the two collide. That’s how I ended up writing a controller ad in which a button press throws a punch across the living room.",
+    "story": "I like telling stories with a straight face and letting the joke sneak into the frame. I work without background music, so a controller click, a kettle or the traffic outside my window gets a speaking part."
   },
-  {
-   "id": "product-video",
-   "title": "Product ad, short-form video",
-   "category": "ads",
-   "type": "video",
-   "note": "Product ad",
-   "cover": "",
-   "src": "",
-   "brief": "",
-   "idea": "",
-   "execution": "",
-   "result": ""
-  },
-  {
-   "id": "product-static",
-   "title": "Product ad, static",
-   "category": "ads",
-   "type": "photo",
-   "note": "Static ad",
-   "cover": "",
-   "src": "",
-   "brief": "",
-   "idea": "",
-   "execution": "",
-   "result": ""
-  },
-  {
-   "id": "identity",
-   "title": "Brand identity",
-   "category": "design",
-   "type": "photo",
-   "note": "Graphic design",
-   "cover": "",
-   "src": "",
-   "brief": "",
-   "idea": "",
-   "execution": "",
-   "result": ""
-  },
-  {
-   "id": "b2b-leads",
-   "title": "B2B lead-generation campaign",
-   "category": "campaigns",
-   "type": "campaign",
-   "note": "Google and Meta",
-   "cover": "",
-   "src": "",
-   "brief": "Dummy text: the brief.",
-   "idea": "Dummy text: the idea.",
-   "execution": "Dummy text: what you did.",
-   "result": "Dummy text: only real results."
-  },
-  {
-   "id": "posters",
-   "title": "Poster series",
-   "category": "design",
-   "type": "photo",
-   "note": "Graphic design",
-   "cover": "",
-   "src": "",
-   "brief": "",
-   "idea": "",
-   "execution": "",
-   "result": ""
-  },
-  {
-   "id": "product-film",
-   "title": "Cinematic product film",
-   "category": "films",
-   "type": "video",
-   "note": "Direction, edit, grade",
-   "cover": "",
-   "src": "",
-   "brief": "",
-   "idea": "",
-   "execution": "",
-   "result": ""
-  },
-  {
-   "id": "social-launch",
-   "title": "Social launch campaign",
-   "category": "campaigns",
-   "type": "campaign",
-   "note": "Reels and Meta Ads",
-   "cover": "",
-   "src": "",
-   "brief": "Dummy text: the brief.",
-   "idea": "Dummy text: the idea.",
-   "execution": "Dummy text: what you did.",
-   "result": "Dummy text: only real results."
-  }
- ],
- "posts": [
-  {
-   "id": "idea-first",
-   "title": "The idea comes before the ad",
-   "date": "Sample post",
-   "cover": "",
-   "summary": "Dummy summary.",
-   "body": "Dummy first paragraph.\n\nDummy second paragraph."
-  },
-  {
-   "id": "seo-checks",
-   "title": "What I check first in SEO",
-   "date": "Sample post",
-   "cover": "",
-   "summary": "Dummy summary.",
-   "body": "Dummy first paragraph.\n\nDummy second paragraph."
-  },
-  {
-   "id": "film-notes",
-   "title": "Notes from learning to edit",
-   "date": "Sample post",
-   "cover": "",
-   "summary": "Dummy summary.",
-   "body": "Dummy first paragraph.\n\nDummy second paragraph."
-  }
- ]
+  "projects": [
+    {
+      "id": "b2b-leads",
+      "title": "From ad click to branch enquiry",
+      "category": "campaigns",
+      "note": "DOZCO · Professional work",
+      "cover": "dozer.webp",
+      "type": "photo",
+      "src": "",
+      "brief": "A mini excavator enquiry and a request for spare parts can land in the same inbox. The sales team needs to know what the buyer wants and which branch can help.",
+      "idea": "Review performance by product, then bring the sales team’s feedback into the next targeting decision.",
+      "execution": "I handled strategy, audience targeting and analysis for a combined ₹1 lakh Google and Meta budget. The agency executed campaigns. I reviewed click-through rate, cost per click and cost per lead, routed enquiries across 40 branches and followed up on lead quality.",
+      "result": "Illustrative calculation only — ₹20,000 in spend and 16 enquiries give a cost per enquiry of ₹1,250. If only four qualify, each qualified enquiry costs ₹5,000. That second figure changes the budget conversation.",
+      "file": "project-b2b-leads.html"
+    },
+    {
+      "id": "product-video",
+      "title": "One button too many",
+      "category": "ads",
+      "note": "EvoFox · Independent concept",
+      "cover": "game.webp",
+      "type": "photo",
+      "src": "",
+      "brief": "Can a controller ad make the viewer feel a button press before they see the product close up?",
+      "idea": "An exhausted commuter starts a fighting game. A second version of him appears beside the sofa and mirrors every input. One enthusiastic punch sends the frame to black.",
+      "execution": "I’d shoot both roles with a locked camera, mask the takes together in Fusion and cut from the impact to a quiet controller close-up. A plastic click, a sleeve brushing fabric and a single thud carry the joke.",
+      "result": "Planned deliverables include a 20-second spot and a vertical cut. I’d test the duplicate reveal against an opening close-up of the button. This is a self-initiated pitch, unaffiliated with EvoFox.",
+      "file": "project-product-video.html"
+    },
+    {
+      "id": "darjeeling",
+      "title": "Darjeeling, without music",
+      "category": "films",
+      "note": "Personal film · In development",
+      "cover": "hills.webp",
+      "type": "photo",
+      "src": "",
+      "brief": "What would I remember about a hill town if I closed my eyes?",
+      "idea": "Let a sound arrive before its source. Steam from a kettle becomes mist over the hills. A whistle takes us from a tea stall to the tracks.",
+      "execution": "I’m working from my own travel footage. The edit begins with a tight frame, builds a rhythm from footsteps and traffic, and holds the widest shot until the street goes quiet.",
+      "result": "A 30–60 second short is planned. My test for the rough cut is whether a listener can follow the change of scene without seeing it.",
+      "file": "project-darjeeling.html"
+    },
+    {
+      "id": "identity",
+      "title": "Off the loading screen",
+      "category": "design",
+      "note": "Streetwear · Spec campaign",
+      "cover": "wear.webp",
+      "type": "photo",
+      "src": "",
+      "brief": "Design a streetwear launch for people who recognise gaming references but would never wear a giant game logo.",
+      "idea": "Borrow the rhythm of a character selection screen. Hold the pose as each cut changes the outfit, then let the model walk out of the frame.",
+      "execution": "The concept pairs a saturated red backdrop with oversized silhouettes. Each poster crops one garment detail for a matching mobile story. The final frame links to that exact fit.",
+      "result": "Proposed outputs include three posters, a six-second loop and a product page. I’d compare product visits per story view across the three looks.",
+      "file": "project-identity.html"
+    },
+    {
+      "id": "local-search",
+      "title": "Making 40+ branches easier to find",
+      "category": "campaigns",
+      "note": "DOZCO · Local SEO",
+      "cover": "local.webp",
+      "type": "photo",
+      "src": "",
+      "brief": "A buyer searching for local service needs a working phone number, a recognisable location and a clear route to the branch.",
+      "idea": "Treat every Google Business Profile as a local front door. Check the customer’s next step from each listing.",
+      "execution": "I managed and optimised 40+ profiles, coordinated with branch teams on local information and requested photographs of offices and service teams. I also worked with developers on site improvements and reviewed search performance in Search Console.",
+      "result": "My review separates discovery from action. I check search impressions and clicks, then look at calls, direction requests and relevant enquiries before recommending a change.",
+      "file": "project-local-search.html"
+    },
+    {
+      "id": "testimonials",
+      "title": "Three voices on one machine",
+      "category": "films",
+      "note": "DOZCO · Field production",
+      "cover": "dozer.webp",
+      "type": "photo",
+      "src": "",
+      "brief": "An owner, a technician and an operator spend their day thinking about different parts of the same machine.",
+      "idea": "Give each person a different question. Ask the owner about the buying decision, the technician about service access and the operator about a full shift.",
+      "execution": "I coordinated site visits and product shoots, conducted customer testimonial shoots and prepared prompts in English and Hindi. I planned working shots around the tasks customers described.",
+      "result": "The proposed edit pairs each claim with a close-up of the relevant operation. A product page can carry the full conversation while individual answers work as short sales clips.",
+      "file": "project-testimonials.html"
+    }
+  ],
+  "posts": [
+    {
+      "id": "idea-first",
+      "title": "The shot that makes a product claim believable",
+      "summary": "What I’d film after a customer says a machine is easy to service.",
+      "body": "I’d ask the technician to show me the first thing they check in the morning. Where do they stand? What do they open? Can they reach it wearing gloves?\n\nA wide shot establishes the height of the panel. A close-up shows the latch. Staying on the same take as the technician reaches inside gives the viewer a sense of effort.\n\nI’d keep the customer’s own words over that sequence. If the claim needs a different shot to look convincing, I need to ask a better question.",
+      "date": "Field notes",
+      "cover": "",
+      "file": "post-idea-first.html"
+    },
+    {
+      "id": "seo-checks",
+      "title": "Where a local search can go wrong",
+      "summary": "A quick route from a search result to a real branch.",
+      "body": "I start on a phone and search for the product and city together. I check the listing, follow the website link and try to find the relevant contact without returning to search.\n\nIf the path ends on a national homepage with no branch details, I save the exact query and landing page. That gives the development team a specific issue to reproduce.\n\nAfter the fix, I repeat the journey and ask the branch whether callers are reaching the right team.",
+      "date": "Field notes",
+      "cover": "",
+      "file": "post-seo-checks.html"
+    },
+    {
+      "id": "film-notes",
+      "title": "Cutting a scene by ear",
+      "summary": "A small editing exercise with a kettle and a street.",
+      "body": "Start with a quiet room. Record the switch, the first bubbles and the click when the kettle stops. Leave a few seconds of room tone on either side.\n\nOn the timeline, bring street noise in under the steam. Cut to the road only after the viewer can hear traffic. Then try the opposite order.\n\nI like the first version because the sound gives me a reason to look outside. It’s a small way to build anticipation without a score.",
+      "date": "Field notes",
+      "cover": "",
+      "file": "post-film-notes.html"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "frame-0",
+      "type": "photo",
+      "title": "After the rain",
+      "alt": "Yellow taxi on a wet Kolkata street",
+      "cover": "taxi.webp",
+      "src": "taxi.webp",
+      "note": "AI concept image"
+    },
+    {
+      "id": "frame-1",
+      "type": "video",
+      "title": "Press play",
+      "alt": "Violet kinetic typography",
+      "cover": "loop0.webp",
+      "src": "loop0.mp4",
+      "note": "Sample motion study"
+    },
+    {
+      "id": "frame-2",
+      "type": "photo",
+      "title": "First pour",
+      "alt": "Sunlit tea poured into clay cups",
+      "cover": "tea.webp",
+      "src": "tea.webp",
+      "note": "AI concept image"
+    },
+    {
+      "id": "frame-3",
+      "type": "photo",
+      "title": "The crossing",
+      "alt": "Howrah Bridge at sunset",
+      "cover": "bridge.webp",
+      "src": "bridge.webp",
+      "note": "AI concept image"
+    },
+    {
+      "id": "frame-4",
+      "type": "video",
+      "title": "Orbit",
+      "alt": "Vermilion ellipses on black",
+      "cover": "loop1.webp",
+      "src": "loop1.mp4",
+      "note": "Sample motion study"
+    },
+    {
+      "id": "frame-5",
+      "type": "photo",
+      "title": "Slow lane",
+      "alt": "Vintage tram beneath a canopy of trees",
+      "cover": "tram.webp",
+      "src": "tram.webp",
+      "note": "AI concept image"
+    }
+  ]
 }
