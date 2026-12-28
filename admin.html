@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Dashboard</title>
+<style>body{font:16px system-ui;max-width:760px;margin:auto;padding:20px}input,textarea,select,button{font:inherit;padding:9px;margin:4px 0}input:not([type=file]),textarea{width:100%;box-sizing:border-box}summary{cursor:pointer;padding:8px 0;font-weight:600}details{border-bottom:1px solid #ccc}button{cursor:pointer}#bar{position:sticky;bottom:0;background:#fff;padding:10px 0}label{display:block;font-size:13px;color:#555;margin-top:8px}</style></head><body>
+<h1>Dashboard</h1>
+<div id="login"><label>GitHub token</label><input id="tok" type="password" autocomplete="off"><label>Repository</label><input id="repo" value="digitalshoaib/Shoaib"><label>Branches to update (live branch first)</label><input id="br" value="gh-pages,master"><button id="go">Open dashboard</button></div>
+<div id="ed"></div><div id="bar" hidden><button id="save">Publish changes</button> <span id="msg"></span></div>
+<script>
+const $=s=>document.querySelector(s);let C
+const branches=()=>$('#br').value.split(',').map(s=>s.trim()).filter(Boolean)
+const say=t=>$('#msg').textContent=t
+async function api(path,branch,body){const url=`https://api.github.com/repos/${$('#repo').value}/contents/${path}`
+ const headers={Authorization:'Bearer '+$('#tok').value,Accept:'application/vnd.github+json'}
+ const r=await fetch(url+'?ref='+branch,{headers,cache:'no-store'}),old=r.ok?await r.json():null
+ if(!body){if(!old)throw Error('Could not read '+path+'. Check token, repository and branch.');return old}
+ const w=await fetch(url,{method:'PUT',headers,body:JSON.stringify({message:'Update '+path,content:body,branch,sha:old?.sha})})
+ if(!w.ok)throw Error(branch+': '+(await w.json()).message)}
+const b64=bytes=>{let s='';for(let i=0;i<bytes.length;i+=32768)s+=String.fromCharCode(...bytes.subarray(i,i+32768));return btoa(s)}
+function el(tag,props,parent){const e=Object.assign(document.createElement(tag),props);parent&&parent.append(e);return e}
+function field(box,obj,k){el('label',{textContent:k},box)
+ const opts={type:['video','photo','campaign'],category:['films','ads','design','campaigns']}[k]
+ const i=el(opts?'select':String(obj[k]).length>50||k==='body'?'textarea':'input',{},box)
+ opts&&opts.forEach(o=>el('option',{textContent:o},i));i.value=obj[k];i.rows=4;i.oninput=()=>obj[k]=i.value
+ if(['cover','src','showreel'].includes(k)){const f=el('input',{type:'file',accept:'image/*,video/mp4'},box)
+  f.onchange=async()=>{const file=f.files[0];if(!file)return;if(file.size>20e6)return say('Over 20 MB. Upload the video to YouTube and paste its link.')
+   try{say('Uploading…');const path='images/'+Date.now()+'-'+file.name.replace(/[^\w.]+/g,'-'),data=b64(new Uint8Array(await file.arrayBuffer()))
+    for(const br of branches())await api(path,br,data);i.value=obj[k]=path;say('Uploaded. Now press Publish changes.')}catch(e){say(e.message)}}}}
+function section(title){const d=el('details',{},$('#ed'));el('summary',{textContent:title},d);return d}
+function draw(){const open=[...document.querySelectorAll('#ed>details')].map(d=>d.open);$('#ed').innerHTML=''
+ const g=section('General');field(g,C,'email');field(g,C,'showreel')
+ const t=section('Page texts');for(const k in C.text)field(t,C.text,k)
+ for(const name of ['projects','posts']){const s=section(name==='projects'?'Projects':'Blog posts')
+  el('button',{textContent:'+ Add new',onclick:()=>{const n=Object.fromEntries(Object.keys(C[name][0]||{id:'',title:''}).map(k=>[k,'']));n.id='item-'+Date.now();n.title='New item';if(name==='projects'){n.type='photo';n.category='design'}C[name].unshift(n);draw()}},s)
+  C[name].forEach((item,i)=>{const d=el('details',{},s);el('summary',{textContent:item.title},d);for(const k in item)if(k!=='id')field(d,item,k)
+   el('button',{textContent:'Move up',onclick:()=>{if(i){C[name].splice(i-1,0,...C[name].splice(i,1));draw()}}},d)
+   el('button',{textContent:'Delete',onclick:e=>{if(e.target.textContent==='Delete')return e.target.textContent='Tap again to delete';C[name].splice(i,1);draw()}},d)})}
+ document.querySelectorAll('#ed>details').forEach((d,i)=>d.open=!!open[i])}
+$('#go').onclick=async()=>{try{const f=await api('content.json',branches()[0]);C=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));$('#login').hidden=true;$('#bar').hidden=false;draw()}catch(e){alert(e.message)}}
+$('#save').onclick=async()=>{try{say('Publishing…');const data=b64(new TextEncoder().encode(JSON.stringify(C,null,1)));for(const br of branches())await api('content.json',br,data);say('Saved. The live site updates in a few minutes.')}catch(e){say(e.message)}}
+</script></body></html>
